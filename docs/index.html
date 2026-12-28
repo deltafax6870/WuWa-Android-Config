@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Make a portable Engine.ini patch for Wuthering Waves on Android. Select a chipset, compare presets and download a backup-aware installer.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>WuWa · Android config generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="generator.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+  <div class="brand"><svg width="41" height="29" viewBox="0 0 41 29" aria-hidden="true"><path fill="currentColor" d="M0 2h7l6 16 4-10 4 9-5 10H9zm16 0h7l6 16 6-16h6L32 27h-7z"/></svg>WuWa<span>ANDROID</span></div>
+  <div class="links"><a href="#install">How to apply</a><a id="repo" hidden>GitHub ↗</a>
+    <a class="discord" href="https://discord.gg/BbTHFQVJ4" target="_blank" rel="noopener noreferrer">
+      <svg width="21" height="20" viewBox="0 0 28 24" fill="currentColor" aria-hidden="true"><path d="M6 3 11 1l1 2h4l1-2 5 2q5 7 5 15l-7 4-2-3 3-2a19 19 0 0 1-14 0l3 2-2 3-7-4Q1 10 6 3Z"/><ellipse cx="9.5" cy="12" rx="2.3" ry="2.8" fill="#5454d7"/><ellipse cx="18.5" cy="12" rx="2.3" ry="2.8" fill="#5454d7"/></svg>
+      <span>Modding Discord</span> ↗
+    </a>
+  </div>
+</nav></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker"><i></i> WUTHERING WAVES &nbsp;/&nbsp; GLOBAL 4.0</div>
+    <h1>Config generator<span>.</span></h1>
+    <p>Choose your hardware and tune the effects. Keep your phone’s own GPU profile.</p>
+    <svg class="landscape" viewBox="0 0 480 170" aria-hidden="true">
+      <circle cx="322" cy="68" r="47" fill="#ef5733"/>
+      <path d="M0 135 78 119 128 89 150 103 187 70 200 80 236 52 256 70 276 63 331 111 381 85 421 112 480 123V170H0Z" fill="#d7d8ce"/>
+      <path d="m35 153 80-38 32 13 41-26 47-48-16 51-32 19 46-13 49-22 54 34 52-24 45-36 47-3v110H35Z" fill="#aeb5a9"/>
+      <path d="M7 164 95 144 176 139 240 119 278 96 317 111 355 122 413 90 461 42 480 48V170H7Z" fill="#666f65"/>
+      <path d="m55 170 115-15 153-17 42-6 61-30 54-38v106Z" fill="#222b28"/>
+      <g fill="none" stroke="#f6f5f0" stroke-width="1.5"><path d="m141 168 168-19 64-14 63-29 44-28M230 168l90-13 58-14 66-30 36-27M300 168l78-19 66-31 36-25M346 168l44-16 59-27 31-23M395 168l64-35 21-15"/></g>
+      <path fill="#26342f" d="m361 84 7-4 6 1-6 1zm-21-9 10-4 5 2-5-1zm14-9 8-4 6 2-6-1z"/>
+    </svg>
+  </section>
+  <div class="grid">
+    <section class="panel controls" aria-label="Patch options">
+      <div class="field">
+        <label for="chip"><b>01</b> Device or chipset</label>
+        <select id="chip"></select>
+      </div>
+      <div class="field">
+        <label for="preset"><b>02</b> Graphics preset</label>
+        <select id="preset" aria-describedby="explain"></select>
+        <p class="hint" id="explain"></p>
+      </div>
+      <div class="field">
+        <h2><b>03</b> Optimizations</h2>
+        <label class="switch"><input type="checkbox" id="first" role="switch" checked><span><strong>Pass 1 · World &amp; streaming</strong><small>Vegetation, mesh detail and particles</small></span><i></i></label>
+        <label class="switch"><input type="checkbox" id="second" role="switch" checked><span><strong>Pass 2 · Lighting &amp; combat</strong><small>Blur, reflections, shadow maps and fog</small></span><i></i></label>
+      </div>
+      <button id="reset" class="link">Reset to suggested settings</button>
+    </section>
+    <section class="panel preview" aria-label="Generated file">
+      <div class="filebar"><span><em></em>Engine.ini</span><button id="copy">Copy patch</button></div>
+      <div id="summary" role="status"></div>
+      <pre tabindex="0" aria-label="Engine.ini patch"><code id="code"></code></pre>
+      <div class="actions">
+        <button id="download" class="primary">Download setup ZIP <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></button>
+        <p>Includes the patch, ADB installer and rollback instructions.</p>
+      </div>
+    </section>
+  </div>
+  <p class="notice" role="status" id="feedback"></p>
+  <section class="panel local">
+    <div><h2>Already using a modder’s config?</h2>
+      <p>Choose your existing <code>Engine.ini</code> to download a merged copy. No files are uploaded. Direct folder editing makes a backup before writing.</p></div>
+    <div class="local-actions">
+      <button id="load" class="secondary">Merge local INI &nbsp;＋</button>
+      <button id="applyLocal" class="link" hidden>Apply in a local folder</button>
+    </div>
+    <p id="folderStatus" role="status"></p>
+    <input type="file" id="file" accept=".ini" hidden>
+    <div id="imported" hidden><p id="details"></p><div class="row"><button id="save" class="secondary">Save merged Engine.ini</button><button id="remove" class="link">Clear file</button></div></div>
+    <p id="file-error" role="alert"></p>
+  </section>
+  <section id="install">
+    <h2>Apply your patch</h2>
+    <div class="steps">
+      <article><b>01</b><h3>Exit the game</h3><p>Back up the files you use. Extract the ZIP on a computer with Python 3.9+ and ADB. Connect one authorized Android device.</p></article>
+      <article><b>02</b><h3>Preview and apply</h3><p>In the extracted folder run <code>python apply.py --dry-run</code>, then <code>python apply.py</code>. Confirm to back up and merge on the phone.</p></article>
+      <article><b>03</b><h3>Test or restore</h3><p>Test a familiar route after warming the cache. To undo, exit and run <code>python apply.py --restore backup-FOLDER</code> with your saved folder name.</p></article>
+    </div>
+    <details><summary>Manual install without ADB</summary><p>Use Merge local INI above with a copy of the game’s file, then replace just that file in the following folder using your preferred file manager. If Engine.ini does not exist, use the one from the ZIP. Android may restrict this directory.</p><code>Android/data/com.kurogame.wutheringwaves.global/files/UE4Game/Client/Client/Saved/Config/Android/</code><p>In supported browsers, Apply in a local folder can edit a copy directly. Choose the folder holding Engine.ini and confirm. To undo, copy the .bak contents back into Engine.ini. Existing profile overrides remain in place. Review <code>dp.Override</code> and both startup files when moving between GPUs.</p></details>
+    <details><summary>What do presets change?</summary><p>Presets use selected graphics values from the 4.0 beta comparisons. The chipset choices are suggestions only. WuWa still selects its renderer. Pass settings take precedence over base settings. No preset forces FPS, HD assets, a device score or a screen resolution.</p><p>Only the G61x reference configuration has been tried on hardware. Other combinations are experimental. The game may overwrite or ignore settings. This unofficial tool is independent of the game publisher.</p></details>
+  </section>
+  <aside><div><h2>Follow the mod work</h2><p>Find community presets and share your results in the modding Discord.</p></div><a class="discord" href="https://discord.gg/BbTHFQVJ4" target="_blank" rel="noopener noreferrer">Join the Discord ↗</a></aside>
+</main>
+<footer class="wrap">WuWa Android &nbsp; / &nbsp; Community project <span>Local generation · No file uploads</span></footer>
+</body></html>

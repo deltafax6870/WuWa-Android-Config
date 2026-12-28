@@ -41,3 +41,7 @@ captures/
 .vscode/
 .idea/
 .DS_Store
+
+# Generated ZIP contents and local rollback data
+backup-*/
+Engine.ini.*.bak
