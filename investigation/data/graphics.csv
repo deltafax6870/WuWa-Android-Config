@@ -1,0 +1,4 @@
+Scope,File,First open (s),First access (s),First modification (s),Last write close (s),Access events,Write close events
+local,LocalStorage.db,,39.929,,,71,0
+device,DeviceStorage.db,,39.995,,,10,0
+ini,GameUserSettings.ini,57.473,,57.473,57.473,0,1

@@ -1,0 +1,15 @@
+Variable,Previous,4.0 beta,Trial,Beta profile,Name found in matching client library
+foliage.CullDistanceScale,10.0,1.0,1.0,mid,False
+foliage.LODDistanceScale,10.0,1.0,1.0,mid,True
+foliage.DensityScaleLOD.DistanceScale,10.0,1,1,low-a,True
+grass.CullDistanceScale,10.0,1.0,1.0,mid,True
+r.StaticMeshLODDistanceScale,0.70,1.0,1.0,mid,True
+r.EmitterSpawnRateScale,2.0,1.0,1.0,mid,True
+Niagara.GPUSorting.UseMaxPrecision,1,0,0,mid,True
+r.ContactShadows,1,0,0,mid,True
+r.Shadow.FarShadowDistanceOverride,60000,0,0,mid,True
+r.LensFlareQuality,2,0,0,mid,True
+r.MobileVolumetricFog.ShadingRate,1.0,0.5,0.5,mid,True
+r.TranslucencyLightingVolumeDim,32,16,16,mid,True
+r.Streaming.PrioritizeMeshLODRetention,1,0,0,mid,True
+wp.Runtime.LoadingRangeScale,1.0,0.2,0.8,mid,True

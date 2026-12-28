@@ -1,0 +1,12 @@
+File,First read (s),Opens,Access events,Modification events,Writable closes,Separate control
+Client/UE4CommandLine.txt,1.818,1,1,0,0,read observed
+UE4CommandLine.txt,—,0,0,0,0,read observed
+MountLauncher.txt,1.924,3,2,1,1,—
+MountResource_SD.txt,8.099,2,1,2,1,—
+MountResource_HD.txt,—,0,0,0,0,—
+Engine.ini,10.118,5,4,2,1,—
+Scalability.ini,10.323,2,1,1,1,—
+DeviceProfiles.ini,10.331,2,1,1,1,—
+GameUserSettings.ini,10.334,5,1,6,4,—
+LocalStorage.db,13.607,2,112,2,1,—
+DeviceStorage.db,13.608,2,864,0,1,—

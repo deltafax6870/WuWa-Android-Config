@@ -1,0 +1,18 @@
+Group,Name,Previous INI,Compiled default,Trial,Default source,Name file offset,Registration reference VA,Purpose
+Combat,r.Kuro.RadialBlur.Downsample,Absent,0,1,Registration argument,0x8c9d48c,0xf28909c,Limit mobile radial blur to a 1280-pixel longest edge.
+Combat,r.Kuro.NiagaraBlur.Downsample,Absent,2,4,Integer data initializer and help text,0x8c9d4c6,0xac7ce6c,Reduce the resolution of the Niagara blur pass.
+Combat,r.Kuro.NiagaraBlur.SeparateDispersion,Absent,0,1,Registration help text,0x8ba4e78,0xac7cf24,Separate color dispersion from blur sampling.
+Combat,r.kuro.DataDistortionDownSample,Absent,0,1,Registration argument,0x8c9dca4,0xeecff38,Request cheaper distortion rendering.
+Combat,r.Kuro.SeparateTranslucencyBlur,Absent,1,0,Registration argument,0x8b2726e,0xf34ac30,Skip simulated depth blur on translucent effects.
+Lighting,r.KuroVolumetricLight.RayMarchingStep,Absent,32,16,Registration argument,0x8b72c9c,0xef31170,Use the lower supported step count for volumetric lighting.
+Lighting,r.Mobile.GTAO.NumAngles,Absent,2,1,Registration argument,0x8abc078,0xf28a648,Use one angle for mobile ambient occlusion. May increase noise.
+Shadows,r.Shadow.MaxResolution,Absent,2048,1024,Registration argument,0x8b85ece,0xdcee4f8,Limit shadow depth resolution.
+Shadows,r.Shadow.MaxCSMResolution,Absent,2048,1024,Registration argument,0x8b87ba6,0xdcee564,Limit cascaded shadow map resolution.
+Shadows,r.Shadow.WholeSceneShadowCacheMb,Absent,150,96,GWholeSceneShadowCacheMb data initializer,0x8d49d60,0xf5fd258,Lower the whole-scene shadow cache budget. More redraws are possible.
+Reflections,r.Kuro.PlanarReflection.MaxCountPerFrame,Absent,-1,1,Registration argument,0x8c937f8,0xf249ea8,Budget one SingleActive reflection update per frame. Others can lag.
+Reflections,r.Kuro.PlanarReflection.MaxScreenPercentage,Absent,100.0,60,Registration argument,0x8cb96a8,0xf249f14,Cap SingleActive reflection percentage when dynamic reflections are off.
+Reflections,r.Mobile.WaterSSRStep,32,16,16,Registration argument,0x8b7307a,0xf20c7fc,Undo the existing 32-step water reflection override.
+Vegetation,r.Kuro.Foliage.MobileGrassCullDistanceMax,Absent,5100.0,3800,Registration argument,0x8a08096,0x10489ca4,Reduce mobile grass cutoff.
+Vegetation,r.Kuro.Foliage.MobileGrass3_0CullDistanceMax,Absent,20000.0,15000,Registration argument,0x8a08646,0x10489e6c,Reduce the separate Grass3_0 cutoff.
+Vegetation,r.Kuro.Foliage.MobileFarCullDistanceMax,Absent,10500.0,8500,Registration argument,0x8a083d6,0x104893bc,Reduce the mobile far vegetation cutoff.
+Vegetation,r.Kuro.Foliage.MobileSuperFarCullDistanceMax,Absent,15100.0,12000,Registration argument,0x8a0827e,0x10489584,Reduce the mobile super-far cutoff.

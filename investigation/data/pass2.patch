@@ -1,0 +1,31 @@
+--- a/Android_config/UE4Game/Client/Client/Saved/Config/Android/Engine.ini
++++ b/Android_config/UE4Game/Client/Client/Saved/Config/Android/Engine.ini
+@@ -454,5 +454,5 @@
+ r.Mobile.WaterSSR=1
+ r.Mobile.WaterSSRResDiv=0.6
+-r.Mobile.WaterSSRStep=32
++r.Mobile.WaterSSRStep=16
+ r.Mobile.WaterTAAWeight=0.8
+ r.Mobile.WaterHighQianXiMaterial=True
+@@ -886,4 +886,21 @@
+ 
+ [ConsoleVariables]
++r.Kuro.RadialBlur.Downsample=1
++r.Kuro.NiagaraBlur.Downsample=4
++r.Kuro.NiagaraBlur.SeparateDispersion=1
++r.kuro.DataDistortionDownSample=1
++r.Kuro.SeparateTranslucencyBlur=0
++r.KuroVolumetricLight.RayMarchingStep=16
++r.Mobile.GTAO.NumAngles=1
++r.Shadow.MaxResolution=1024
++r.Shadow.MaxCSMResolution=1024
++r.Shadow.WholeSceneShadowCacheMb=96
++r.Kuro.PlanarReflection.MaxCountPerFrame=1
++r.Kuro.PlanarReflection.MaxScreenPercentage=60
++r.Mobile.WaterSSRStep=16
++r.Kuro.Foliage.MobileGrassCullDistanceMax=3800
++r.Kuro.Foliage.MobileGrass3_0CullDistanceMax=15000
++r.Kuro.Foliage.MobileFarCullDistanceMax=8500
++r.Kuro.Foliage.MobileSuperFarCullDistanceMax=12000
+ foliage.CullDistanceScale=1.0
+ foliage.LODDistanceScale=1.0

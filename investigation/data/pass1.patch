@@ -1,0 +1,113 @@
+--- a/Android_config/UE4Game/Client/Client/Saved/Config/Android/Engine.ini
++++ b/Android_config/UE4Game/Client/Client/Saved/Config/Android/Engine.ini
+@@ -107,5 +107,5 @@
+ r.DynamicMeshElementByParallel=1
+ r.EarlyZPass=2
+-r.EmitterSpawnRateScale=2.0
++r.EmitterSpawnRateScale=1.0
+ r.EnableGetDynElemsCache=1
+ r.EyeAdaptation.ExponentialTransitionSpeedDown=1.2
+@@ -175,5 +175,5 @@
+ r.Mobile.UseHalfResDepth32=0
+ r.Mobile.UseKuroShapeAttenuation=1
+-r.MobileVolumetricFog.ShadingRate=1.0
++r.MobileVolumetricFog.ShadingRate=0.5
+ r.MultithreadedLightmapEncode=1
+ r.NormalMapsForStaticLighting=1
+@@ -261,5 +261,5 @@
+ wp.Runtime.KuroRuntimeStreamingRangeOverallScale=1.0
+ wp.Runtime.KuroRuntimeUseCustomLoadingRangeSetting=1
+-wp.Runtime.LoadingRangeScale=1.0
++wp.Runtime.LoadingRangeScale=0.8
+ wp.Runtime.MaxLoadingStreamingCells=4
+ wp.Runtime.PlannedLoadingRangeScale=1.0
+@@ -268,17 +268,17 @@
+ 
+ [/Script/Engine.RendererOverrideSettings]
+-foliage.CullDistanceScale=10.0
++foliage.CullDistanceScale=1.0
+ foliage.DensityScale=0.7
+ foliage.DensityScaleLOD.DensityType=1
+-foliage.DensityScaleLOD.DistanceScale=10.0
++foliage.DensityScaleLOD.DistanceScale=1
+ foliage.DensityScaleLOD.DistanceType=1
+ foliage.DensityScaleLOD.DrawCallOptimize=1
+ foliage.DensityScaleLOD.Switch=1
+ foliage.DensityType=1
+-foliage.LODDistanceScale=10.0
++foliage.LODDistanceScale=1.0
+ Foliage.LODBias=0
+ foliage.MinimumScreenSize=0.01
+ grass.AnimationRate=60
+-grass.CullDistanceScale=10.0
++grass.CullDistanceScale=1.0
+ grass.DensityScale=0.7
+ grass.DisableDynamicShadows=1
+@@ -312,5 +312,5 @@
+ r.ClearCoatRoughReflection=1
+ r.ComputeSkinCache=1
+-r.ContactShadows=1
++r.ContactShadows=0
+ r.ContactShadows.NonShadowCastingIntensity=0.5
+ r.ContactShadowsLength=6.0
+@@ -405,5 +405,5 @@
+ r.LandscapeLODDistributionScale=8.0
+ r.LandscapeSubSectionBoundsTolerance=10.0
+-r.LensFlareQuality=2
++r.LensFlareQuality=0
+ r.LightShaftBloom=0
+ r.LightShaftBloomScale=0.0
+@@ -533,5 +533,5 @@
+ r.Shadow.EnableMobilePerObjectShadow=1
+ r.Shadow.FadeResolution=128
+-r.Shadow.FarShadowDistanceOverride=60000
++r.Shadow.FarShadowDistanceOverride=0
+ r.Shadow.ForceSerialSingleRenderpass=0
+ r.Shadow.ForceUpdateCSMOnce=1
+@@ -555,5 +555,5 @@
+ r.SkeletalMeshLODDistanceScale=0.78
+ r.SkeletalMeshLODScreenSizeScale=0.78
+-r.StaticMeshLODDistanceScale=0.70
++r.StaticMeshLODDistanceScale=1.0
+ r.Shadow.TexelPerPixel=1.0
+ r.Shadow.TransitionScale=0.9
+@@ -654,5 +654,5 @@
+ r.TessellationAdaptivePixelsPerTriangle=256.0
+ r.TranslucencyLightingVolume=1
+-r.TranslucencyLightingVolumeDim=32
++r.TranslucencyLightingVolumeDim=16
+ r.TranslucencyLightingVolumeInnerDistance=800
+ r.TranslucencyLightingVolumeOuterDistance=2000
+@@ -769,5 +769,5 @@
+ r.Streaming.ParallelRenderAssetsNumWorkgroups=4
+ r.Streaming.PerTextureBiasViewBoostThreshold=3.0
+-r.Streaming.PrioritizeMeshLODRetention=1
++r.Streaming.PrioritizeMeshLODRetention=0
+ r.Streaming.QualityExtraLODBiasSetting=-1
+ r.Streaming.UseAsyncRequestsForDDC=1
+@@ -831,5 +831,5 @@
+ Kuro.Niagara.SystemSimulation.SpawnAlignment=2
+ Kuro.Niagara.SystemSimulation.TickDeltaTime=0.0083
+-Niagara.GPUSorting.UseMaxPrecision=1
++Niagara.GPUSorting.UseMaxPrecision=0
+ p.AllowParallelPhysics=1
+ p.ClothPhysics=1
+@@ -886,4 +886,18 @@
+ 
+ [ConsoleVariables]
++foliage.CullDistanceScale=1.0
++foliage.LODDistanceScale=1.0
++foliage.DensityScaleLOD.DistanceScale=1
++grass.CullDistanceScale=1.0
++r.StaticMeshLODDistanceScale=1.0
++r.EmitterSpawnRateScale=1.0
++Niagara.GPUSorting.UseMaxPrecision=0
++r.ContactShadows=0
++r.Shadow.FarShadowDistanceOverride=0
++r.LensFlareQuality=0
++r.MobileVolumetricFog.ShadingRate=0.5
++r.TranslucencyLightingVolumeDim=16
++r.Streaming.PrioritizeMeshLODRetention=0
++wp.Runtime.LoadingRangeScale=0.8
+ r.HairStrands.Binding=1
+ r.HairStrands.Simulation=1

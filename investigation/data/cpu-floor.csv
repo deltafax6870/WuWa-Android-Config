@@ -1,0 +1,186 @@
+Seconds,Big CPU minimum MHz,Big CPU current MHz,Big CPU maximum MHz,Battery C,Shell max C,GPU busy %,Helper
+0.0,400,1400,2200,37.0,38.226,15,Waiting for WuWa and FrameProbe
+0.48,400,400,2200,37.0,38.226,9,Waiting for WuWa and FrameProbe
+0.96,400,400,2200,37.0,38.051,12,Waiting for WuWa and FrameProbe
+1.44,400,400,2200,37.0,38.051,12,Waiting for WuWa and FrameProbe
+1.92,400,400,2200,37.0,38.051,11,Waiting for WuWa and FrameProbe
+2.4,400,400,2200,37.0,38.051,11,Waiting for WuWa and FrameProbe
+2.88,400,400,2200,37.0,38.051,0,Waiting for WuWa and FrameProbe
+3.36,2800,2800,2800,37.0,38.051,97,Waiting for WuWa and FrameProbe
+3.84,2800,2800,2800,37.0,38.051,95,Waiting for WuWa and FrameProbe
+4.32,400,2200,2200,37.0,38.051,99,Waiting for WuWa and FrameProbe
+4.79,400,2700,2700,37.0,38.051,100,Waiting for WuWa and FrameProbe
+5.27,400,2700,2700,37.0,38.051,100,Waiting for WuWa and FrameProbe
+5.74,1400,2200,2700,37.0,38.032,100,Active - 1400 MHz big-core minimum requested
+6.2,1400,2700,2700,37.0,38.032,97,Active - 1400 MHz big-core minimum requested
+6.67,1400,2700,2700,37.0,38.032,100,Active - 1400 MHz big-core minimum requested
+7.14,1400,2700,2700,37.0,38.032,100,Active - 1400 MHz big-core minimum requested
+7.61,1400,2700,2700,37.0,38.032,100,Active - 1400 MHz big-core minimum requested
+8.09,400,2700,2700,37.0,38.032,100,Waiting for WuWa and FrameProbe
+8.56,400,2500,2800,37.0,38.032,88,Waiting for WuWa and FrameProbe
+9.04,400,2800,2800,37.0,38.032,95,Waiting for WuWa and FrameProbe
+9.52,400,2800,2800,37.0,38.032,99,Waiting for WuWa and FrameProbe
+9.99,400,2800,2800,37.0,38.032,100,Waiting for WuWa and FrameProbe
+10.46,1400,2800,2800,37.0,38.032,89,Active - 1400 MHz big-core minimum requested
+10.93,1400,2800,2800,37.0,38.717,100,Active - 1400 MHz big-core minimum requested
+11.41,1400,2600,2800,37.0,38.717,99,Active - 1400 MHz big-core minimum requested
+11.88,1400,1800,2800,37.0,38.717,100,Active - 1400 MHz big-core minimum requested
+12.36,400,2600,2800,37.0,38.717,100,Off
+12.83,400,2600,2800,37.0,38.717,100,Off
+13.3,400,2800,2800,37.0,38.717,95,Off
+13.77,400,2200,2800,37.0,38.717,100,Off
+14.24,400,2400,2800,37.0,38.717,100,Off
+14.71,400,2800,2800,37.0,38.717,98,Off
+15.19,400,2800,2800,37.0,38.717,100,Off
+15.67,400,2800,2800,37.0,39.362,95,Off
+16.14,400,2300,2800,37.0,39.362,100,Off
+16.62,400,1900,2800,37.0,39.362,100,Off
+17.1,400,2800,2800,37.0,39.362,100,Off
+17.57,400,2200,2800,37.0,39.362,100,Off
+18.05,400,2800,2800,37.0,39.362,90,Waiting for WuWa and FrameProbe
+18.52,400,2800,2800,37.0,39.362,97,Waiting for WuWa and FrameProbe
+19.0,1400,2800,2800,37.0,39.362,100,Waiting for WuWa and FrameProbe
+19.48,1400,2200,2800,37.0,39.362,100,Active - 1400 MHz big-core minimum requested
+19.95,1400,2800,2800,37.0,39.362,100,Active - 1400 MHz big-core minimum requested
+20.42,1400,1900,2800,37.0,39.362,100,Active - 1400 MHz big-core minimum requested
+20.89,1400,1500,2800,37.0,40.108,89,Active - 1400 MHz big-core minimum requested
+21.37,1400,1900,2800,37.0,40.108,100,Active - 1400 MHz big-core minimum requested
+21.84,1400,1900,2800,37.0,40.108,97,Active - 1400 MHz big-core minimum requested
+22.31,1400,2000,2800,37.0,40.108,99,Active - 1400 MHz big-core minimum requested
+22.78,1400,1700,2800,37.0,40.108,100,Active - 1400 MHz big-core minimum requested
+23.26,1400,1700,2800,37.0,40.108,92,Active - 1400 MHz big-core minimum requested
+23.73,1400,1700,2800,37.0,40.108,100,Active - 1400 MHz big-core minimum requested
+24.21,1400,2800,2800,37.0,40.108,100,Active - 1400 MHz big-core minimum requested
+24.69,1400,1700,2800,37.0,40.108,89,Active - 1400 MHz big-core minimum requested
+25.16,1400,1900,2800,37.0,40.108,100,Active - 1400 MHz big-core minimum requested
+25.63,1400,1900,2800,37.0,40.108,90,Active - 1400 MHz big-core minimum requested
+26.11,1400,1700,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+26.58,1400,1700,2800,37.0,40.724,95,Active - 1400 MHz big-core minimum requested
+27.06,1400,2800,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+27.53,1400,1700,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+28.0,1400,2800,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+28.48,1400,1900,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+28.95,1400,1700,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+29.42,1400,2800,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+29.89,1400,1700,2800,37.0,40.724,89,Active - 1400 MHz big-core minimum requested
+30.36,1400,1500,2800,37.0,40.724,100,Active - 1400 MHz big-core minimum requested
+30.83,1400,1600,2800,37.0,41.087,93,Active - 1400 MHz big-core minimum requested
+31.31,1400,2800,2800,37.0,41.087,100,Active - 1400 MHz big-core minimum requested
+31.78,1400,1700,2800,37.0,41.087,94,Active - 1400 MHz big-core minimum requested
+32.25,1400,2800,2800,37.0,41.087,89,Active - 1400 MHz big-core minimum requested
+32.73,1400,2800,2800,37.0,41.087,96,Active - 1400 MHz big-core minimum requested
+33.2,1400,2800,2800,37.0,41.087,100,Active - 1400 MHz big-core minimum requested
+33.67,1400,2800,2800,37.0,41.087,88,Active - 1400 MHz big-core minimum requested
+34.14,1400,2800,2800,37.0,41.087,100,Active - 1400 MHz big-core minimum requested
+34.61,1400,1600,2800,37.0,41.087,100,Active - 1400 MHz big-core minimum requested
+35.08,1400,2800,2800,37.0,41.087,89,Active - 1400 MHz big-core minimum requested
+35.54,1400,1500,2800,37.0,41.087,100,Active - 1400 MHz big-core minimum requested
+36.01,1400,1400,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+36.49,1400,1400,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+36.96,1400,2800,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+37.43,1400,1700,2800,37.0,41.26,90,Active - 1400 MHz big-core minimum requested
+37.9,1400,2100,2800,37.0,41.26,93,Active - 1400 MHz big-core minimum requested
+38.38,1400,1400,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+38.86,1400,1500,2800,37.0,41.26,93,Active - 1400 MHz big-core minimum requested
+39.33,1400,2800,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+39.81,1400,2800,2800,37.0,41.26,100,Active - 1400 MHz big-core minimum requested
+40.29,1400,1500,2800,37.0,41.26,96,Active - 1400 MHz big-core minimum requested
+40.77,1400,2000,2800,37.0,41.536,95,Active - 1400 MHz big-core minimum requested
+41.24,1400,2800,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+41.72,1400,2400,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+42.18,1400,2800,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+42.66,1400,1500,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+43.13,1400,2800,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+43.6,1400,1900,2800,37.0,41.536,96,Active - 1400 MHz big-core minimum requested
+44.08,1400,1400,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+44.56,1400,1400,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+45.03,1400,1900,2800,37.0,41.536,99,Active - 1400 MHz big-core minimum requested
+45.51,1400,1500,2800,37.0,41.536,100,Active - 1400 MHz big-core minimum requested
+45.99,1400,1800,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+46.47,1400,1600,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+46.94,1400,2800,2800,37.0,41.751,97,Active - 1400 MHz big-core minimum requested
+47.42,1400,1400,2800,37.0,41.751,99,Active - 1400 MHz big-core minimum requested
+47.89,1400,2800,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+48.38,1400,2000,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+48.86,1400,2000,2800,37.0,41.751,98,Active - 1400 MHz big-core minimum requested
+49.34,1400,2000,2800,37.0,41.751,97,Active - 1400 MHz big-core minimum requested
+49.82,1400,1400,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+50.29,1400,1400,2800,37.0,41.751,100,Active - 1400 MHz big-core minimum requested
+50.76,1400,1400,2800,37.0,41.97,89,Active - 1400 MHz big-core minimum requested
+51.23,1400,2800,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+51.7,1400,1900,2800,37.0,41.97,96,Active - 1400 MHz big-core minimum requested
+52.17,1400,2800,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+52.65,1400,2800,2800,37.0,41.97,99,Active - 1400 MHz big-core minimum requested
+53.12,1400,2700,2800,37.0,41.97,97,Active - 1400 MHz big-core minimum requested
+53.59,1400,1400,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+54.07,1400,1900,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+54.55,1400,2800,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+55.02,1400,1400,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+55.49,1400,2800,2800,37.0,41.97,100,Active - 1400 MHz big-core minimum requested
+55.97,1400,2800,2800,37.0,42.167,100,Active - 1400 MHz big-core minimum requested
+56.45,1400,2800,2800,37.0,42.167,99,Active - 1400 MHz big-core minimum requested
+56.92,1400,2800,2800,37.0,42.167,98,Active - 1400 MHz big-core minimum requested
+57.39,1400,2800,2800,37.0,42.167,0,Active - 1400 MHz big-core minimum requested
+57.86,2800,2800,2800,37.0,42.167,100,Active - 1400 MHz big-core minimum requested
+58.34,2800,2800,2800,37.0,42.167,89,Active - 1400 MHz big-core minimum requested
+58.82,1400,2800,2800,37.0,42.167,100,Active - 1400 MHz big-core minimum requested
+59.29,1400,2800,2800,38.0,42.167,100,Active - 1400 MHz big-core minimum requested
+59.77,1400,1400,2800,38.0,42.167,100,Active - 1400 MHz big-core minimum requested
+60.25,1400,2800,2800,38.0,42.167,100,Active - 1400 MHz big-core minimum requested
+60.72,1400,2500,2800,37.0,42.167,100,Active - 1400 MHz big-core minimum requested
+61.19,1400,2600,2800,37.0,42.458,99,Active - 1400 MHz big-core minimum requested
+61.67,1400,1400,2800,38.0,42.458,100,Active - 1400 MHz big-core minimum requested
+62.15,1400,2800,2800,38.0,42.458,100,Active - 1400 MHz big-core minimum requested
+62.63,1400,1400,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+63.1,1400,2600,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+63.58,1400,2800,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+64.05,1400,1400,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+64.52,1400,1400,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+64.99,1400,1700,2800,37.0,42.458,100,Active - 1400 MHz big-core minimum requested
+65.47,1400,2800,2800,37.0,42.458,98,Active - 1400 MHz big-core minimum requested
+65.93,400,2300,2800,37.0,42.56,89,Cooling - stock clocks
+66.41,400,2800,2800,37.0,42.56,100,Cooling - stock clocks
+66.89,400,2800,2800,38.0,42.56,100,Cooling - stock clocks
+67.36,400,2800,2800,38.0,42.56,100,Cooling - stock clocks
+67.84,400,2800,2800,38.0,42.56,86,Cooling - stock clocks
+68.31,400,2200,2800,38.0,42.56,0,Cooling - stock clocks
+68.78,400,2800,2800,38.0,42.56,100,Cooling - stock clocks
+69.26,400,2800,2800,38.0,42.56,97,Cooling - stock clocks
+69.73,400,800,2800,38.0,42.56,100,Cooling - stock clocks
+70.2,400,2800,2800,38.0,42.56,100,Cooling - stock clocks
+70.68,400,2800,2800,38.0,42.56,100,Cooling - stock clocks
+71.16,2600,2800,2800,38.0,42.711,100,Cooling - stock clocks
+71.65,400,2500,2800,38.0,42.711,0,Cooling - stock clocks
+72.12,2600,2600,2800,38.0,42.711,92,Cooling - stock clocks
+72.59,400,2100,2800,38.0,42.711,100,Cooling - stock clocks
+73.08,2600,2800,2800,38.0,42.711,100,Cooling - stock clocks
+73.56,400,2800,2800,38.0,42.711,99,Cooling - stock clocks
+74.03,400,2600,2800,38.0,42.711,99,Cooling - stock clocks
+74.5,400,1700,2800,38.0,42.711,100,Cooling - stock clocks
+74.97,400,800,2800,38.0,42.711,90,Cooling - stock clocks
+75.45,400,2200,2800,38.0,42.711,99,Cooling - stock clocks
+75.92,400,1000,2800,38.0,42.993,100,Cooling - stock clocks
+76.4,400,900,2800,38.0,42.993,100,Cooling - stock clocks
+76.87,400,2800,2800,38.0,42.993,99,Cooling - stock clocks
+77.34,400,1100,2800,38.0,42.993,95,Cooling - stock clocks
+77.83,400,1800,2800,38.0,42.993,100,Cooling - stock clocks
+78.3,400,2200,2800,38.0,42.993,100,Cooling - stock clocks
+78.77,400,800,2800,38.0,42.993,100,Cooling - stock clocks
+79.24,400,500,2800,38.0,42.993,95,Cooling - stock clocks
+79.73,400,500,2800,38.0,42.993,100,Cooling - stock clocks
+80.2,400,600,2800,38.0,42.993,100,Cooling - stock clocks
+80.68,400,1000,2800,38.0,42.993,100,Cooling - stock clocks
+81.16,400,800,2300,38.0,43.254,6,Cooling - stock clocks
+81.64,400,900,2300,38.0,43.254,98,Cooling - stock clocks
+82.12,400,1800,2300,38.0,43.254,100,Cooling - stock clocks
+82.59,400,600,2300,38.0,43.254,100,Cooling - stock clocks
+83.06,400,2300,2300,38.0,43.254,100,Cooling - stock clocks
+83.53,400,2300,2300,38.0,43.254,100,Cooling - stock clocks
+84.0,400,1300,2300,38.0,43.254,0,Cooling - stock clocks
+84.47,400,800,2300,38.0,43.254,100,Cooling - stock clocks
+84.94,400,800,2300,38.0,43.254,95,Cooling - stock clocks
+85.41,400,900,2300,38.0,43.254,94,Cooling - stock clocks
+85.89,400,900,2300,38.0,43.154,100,Cooling - stock clocks
+86.38,400,2300,2300,38.0,43.154,100,Cooling - stock clocks
+86.85,400,900,2300,38.0,43.154,100,Cooling - stock clocks
+87.33,400,900,2300,38.0,43.154,100,Cooling - stock clocks

@@ -1,0 +1,23 @@
+Scope,File,First open (s),First access (s),First modification (s),Last write close (s),Access events,Write close events
+mount,MountLauncher.txt,2.085,2.085,31.402,31.402,2,1
+mount,MountShader.txt,2.097,2.098,38.239,38.239,3,1
+mount,MountResource.txt,8.145,8.146,38.243,38.244,1,1
+mount,MountResource_SD.txt,8.146,8.146,38.251,38.251,2,1
+ini,Engine.ini,10.135,10.135,13.229,13.229,4,1
+engine,Manifest.ini,10.227,10.233,,,1,0
+ini,Game.ini,10.244,10.244,13.23,13.23,1,1
+ini,Input.ini,10.251,10.251,13.23,13.231,1,1
+ini,Scalability.ini,10.251,10.253,13.231,13.231,1,1
+ini,Hardware.ini,10.253,10.253,13.232,13.232,1,1
+ini,RuntimeOptions.ini,10.253,10.255,13.232,13.232,1,1
+ini,DeviceProfiles.ini,10.258,10.258,13.232,13.232,1,1
+ini,GameUserSettings.ini,10.26,10.26,13.233,53.614,1,4
+ini,KuroApp.ini,12.17,12.176,13.235,13.235,1,1
+local,LocalStorage.db,13.16,13.16,37.311,19.757,106,1
+device,DeviceStorage.db,13.161,13.161,,19.757,861,1
+manifest,ManifestAggregated_4.0.12.txt,30.545,30.547,,,7,0
+manifest,ManifestLauncher_4.0.12.txt,31.112,31.113,,,2,0
+manifest,ManifestShader_4.0.12.txt,37.005,37.005,,,2,0
+manifest,ManifestResource_4.0.12.txt,37.006,37.011,,,2,0
+manifest,ManifestResource_SD_4.0.12.txt,37.011,37.011,,,2,0
+local,LocalStorage.db-journal,37.308,37.31,37.308,,2,0
